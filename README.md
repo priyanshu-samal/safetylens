@@ -37,7 +37,7 @@ graph TD;
     B -->|API Call| C(Google Gemini API);
     C -->|JSON Response| B;
     B -->|JSON Response| A;
-    B -->|Log Data (Optional)| D(Supabase);
+    B -->|"Log Data (Optional)"| D(Supabase);
 ```
 
 ### Data Flow Sequence
